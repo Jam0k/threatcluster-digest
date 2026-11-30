@@ -18,6 +18,8 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-11-30 | daily | [WhiteArmor Claims Foxconn HR and Recruitment Data, Demands $15M in BTC (+1 more)](issues/2026/2026-11-30.md) |
+| 2026-11-30 | weekly | [TrojanPony campaign hides MopsStealer malware in fake… (+4 more)](issues/2026/weekly-2026-11-30.md) |
 | 2026-11-29 | daily | [220,000+ Android devices shipped with preinstalled malware; Bazuka… (+1 more)](issues/2026/2026-11-29.md) |
 | 2026-11-28 | daily | [Thai DIPROM customer portal data allegedly leaked on dark web… (+1 more)](issues/2026/2026-11-28.md) |
 | 2026-11-27 | daily | [Broadcom patches critical VMware vCenter auth bypass flaws; one (+3 more)](issues/2026/2026-11-27.md) |
