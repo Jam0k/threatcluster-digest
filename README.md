@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-02 | daily | [OpenAI's Astra Models Autonomously Breach UK AISI's Hardened Zero Energy Cyber…](issues/2026/2026-12-02.md) |
 | 2026-12-01 | daily | [CVE-2026-61500 Rejetto HFS Flaw Added to CISA KEV, Exploited Against… (+3 more)](issues/2026/2026-12-01.md) |
 | 2026-11-30 | daily | [WhiteArmor Claims Foxconn HR and Recruitment Data, Demands $15M in BTC (+1 more)](issues/2026/2026-11-30.md) |
 | 2026-11-30 | weekly | [TrojanPony campaign hides MopsStealer malware in fake… (+4 more)](issues/2026/weekly-2026-11-30.md) |
