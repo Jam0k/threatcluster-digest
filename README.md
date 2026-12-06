@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-06 | daily | [CVE-2018-11776: Apache Struts RCE Flaw Listed in CISA KEV, Public… (+3 more)](issues/2026/2026-12-06.md) |
 | 2026-12-05 | daily | [Chinese State Hackers Reportedly Used AI to Breach Several U.S.… (+1 more)](issues/2026/2026-12-05.md) |
 | 2026-12-04 | daily | [Woolworths Everyday Rewards database hacked, 14 million customer… (+6 more)](issues/2026/2026-12-04.md) |
 | 2026-12-03 | daily | [Monash IVF halts ASX trading over 'material' unauthorised data access](issues/2026/2026-12-03.md) |
