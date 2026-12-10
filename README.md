@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-10 | daily | [HashiCorp suspends HCP Terraform after unauthorized access; cause… (+7 more)](issues/2026/2026-12-10.md) |
 | 2026-12-09 | daily | [Mops Stealer Spread Via 3,500+ Fake GitHub Repositories Targeting… (+7 more)](issues/2026/2026-12-09.md) |
 | 2026-12-08 | daily | [ARTEX AI Pentesting Framework Abused in Automated Intrusions Against… (+1 more)](issues/2026/2026-12-08.md) |
 | 2026-12-07 | daily | [Unpatched Exchange Server SE OWA Zero-Day CVE-2026-145693 Under… (+4 more)](issues/2026/2026-12-07.md) |
