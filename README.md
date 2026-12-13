@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-13 | daily | [NemesIIS (CVE-2026-142748): Unauthenticated IIS/ASP.NET RCE Under… (+7 more)](issues/2026/2026-12-13.md) |
 | 2026-12-12 | daily | [Optimizely Script Compromise Delivered iPhone Exploit Kits to… (+7 more)](issues/2026/2026-12-12.md) |
 | 2026-12-11 | daily | [NemesIIS RCE in classic ASP.NET under IIS exploited within hours of… (+6 more)](issues/2026/2026-12-11.md) |
 | 2026-12-10 | daily | [HashiCorp suspends HCP Terraform after unauthorized access; cause… (+7 more)](issues/2026/2026-12-10.md) |
