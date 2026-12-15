@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-15 | daily | [Popup Maker plugin notification feed poisoned to push malicious… (+7 more)](issues/2026/2026-12-15.md) |
 | 2026-12-14 | daily | [NemesIIS IIS flaw exploited to deploy multiple ransomware strains… (+7 more)](issues/2026/2026-12-14.md) |
 | 2026-12-14 | weekly | [China-linked group Vapor Panda used ARTEX AI-agent… (+11 more)](issues/2026/weekly-2026-12-14.md) |
 | 2026-12-13 | daily | [NemesIIS (CVE-2026-142748): Unauthenticated IIS/ASP.NET RCE Under… (+7 more)](issues/2026/2026-12-13.md) |
