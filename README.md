@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-19 | daily | [Cisco Secure Firewall ASA and FTD VPN flaw rated 10/10 and exploited… (+7 more)](issues/2026/2026-12-19.md) |
 | 2026-12-18 | daily | [VMware publishes December 2026 security advisories covering ESX… (+7 more)](issues/2026/2026-12-18.md) |
 | 2026-12-17 | daily | [AI-assisted attacks exploit Microsoft IIS/ASP.NET flaw to breach US… (+7 more)](issues/2026/2026-12-17.md) |
 | 2026-12-16 | daily | [VMware vCenter flaw CVE-2026-123903 added to CISA KEV; attacker… (+7 more)](issues/2026/2026-12-16.md) |
