@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-23 | daily | [Ivanti takes cloud ITSM offline after attackers steal customer… (+7 more)](issues/2026/2026-12-23.md) |
 | 2026-12-22 | daily | [Ivanti Suspends Cloud ITSM After Credential Abuse Reaches Microsoft… (+7 more)](issues/2026/2026-12-22.md) |
 | 2026-12-21 | daily | [AI-assisted cyberattacks surge sharply, CrowdStrike and Sophos report (+7 more)](issues/2026/2026-12-21.md) |
 | 2026-12-21 | weekly | [HMRC hacked via unpatched WebLogic flaw; 8.5 million… (+11 more)](issues/2026/weekly-2026-12-21.md) |
