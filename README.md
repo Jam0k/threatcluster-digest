@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-25 | daily | [AI-assisted attacks exploit Microsoft NemesIIS flaw; US Justice… (+7 more)](issues/2026/2026-12-25.md) |
 | 2026-12-24 | daily | [TeamViewer patches CVSS 10.0 RCE chain CVE-2026-125690 in Remote… (+7 more)](issues/2026/2026-12-24.md) |
 | 2026-12-23 | daily | [Ivanti takes cloud ITSM offline after attackers steal customer… (+7 more)](issues/2026/2026-12-23.md) |
 | 2026-12-22 | daily | [Ivanti Suspends Cloud ITSM After Credential Abuse Reaches Microsoft… (+7 more)](issues/2026/2026-12-22.md) |
