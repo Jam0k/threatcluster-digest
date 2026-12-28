@@ -18,6 +18,8 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2026-12-28 | daily | [NHG Health breach exposes data of 1.1 million people; AI tools… (+7 more)](issues/2026/2026-12-28.md) |
+| 2026-12-28 | weekly | [NemesIIS (CVE-2026-142748) exploited against IIS and… (+11 more)](issues/2026/weekly-2026-12-28.md) |
 | 2026-12-26 | daily | [CISA adds exploited Quantum CatDV Server and Movable Type flaws to… (+7 more)](issues/2026/2026-12-26.md) |
 | 2026-12-25 | daily | [AI-assisted attacks exploit Microsoft NemesIIS flaw; US Justice… (+7 more)](issues/2026/2026-12-25.md) |
 | 2026-12-24 | daily | [TeamViewer patches CVSS 10.0 RCE chain CVE-2026-125690 in Remote… (+7 more)](issues/2026/2026-12-24.md) |
