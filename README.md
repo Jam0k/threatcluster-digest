@@ -18,6 +18,7 @@ The daily edition goes out at 06:00 UTC. The weekly edition goes out on Mondays.
 <!-- issues:start -->
 | Date | Edition | Issue |
 |---|---|---|
+| 2027-01-01 | daily | [France suspends France Titres (ANTS) online services after data… (+7 more)](issues/2027/2027-01-01.md) |
 | 2026-12-31 | daily | [PaperCut Patches Seven Flaws After Targeted Attacks Chained Up to… (+7 more)](issues/2026/2026-12-31.md) |
 | 2026-12-30 | daily | [SonicWall SMA 1000 flaw CVE-2026-152654 added to CISA KEV, federal… (+7 more)](issues/2026/2026-12-30.md) |
 | 2026-12-29 | daily | [Halo2Shell: Public HaloPSA Exploit Prompts Hosted Shutdown… (+7 more)](issues/2026/2026-12-29.md) |
